@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price List</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: white;
+            padding: 20px;
+            line-height: 1.4;
+        }
+
+        .price-list {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .plan {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .free-trial {
+            border-left: 4px solid #4CAF50;
+        }
+
+        .pro-trial {
+            border-left: 4px solid #2196F3;
+        }
+
+        .premium-trial {
+            border-left: 4px solid #FF9800;
+        }
+
+        ul {
+            list-style: none;
+            margin: 10px 0;
+        }
+
+        li {
+            margin-bottom: 5px;
+            padding-left: 15px;
+            position: relative;
+            color: #666;
+        }
+
+        li:before {
+            content: "-";
+            position: absolute;
+            left: 0;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 10px;
+            color: #333;
+        }
+
+        .discount {
+            background: #ff4444;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="price-list">
+        <h1>PRICE LIST</h1>
+
+        <div class="plan free-trial">
+            <h2>Free-trial:</h2>
+            <ul>
+                <li>First 5 usage is free</li>
+                <li>Powered by Deepseek, Gpt-5, Claude, Bugsense AI</li>
+            </ul>
+            <div class="price">Free</div>
+        </div>
+
+        <div class="plan pro-trial">
+            <h2>Pro-trial:</h2>
+            <ul>
+                <li>12 responses per day</li>
+                <li>Powered by Deepseek, Gpt-5, Claude, Bugsense AI</li>
+                <li>High accuracy</li>
+            </ul>
+            <div class="price">25% <span class="discount">скидка</span></div>
+        </div>
+
+        <div class="plan premium-trial">
+            <h2>Premium-trial:</h2>
+            <ul>
+                <li>Unlimited responses</li>
+                <li>Powered by Deepseek, Gpt-5, Claude, Bugsense AI</li>
+                <li>99% accuracy</li>
+                <li>Priority access to new features</li>
+            </ul>
+            <div class="price">40% <span class="discount">скидка</span></div>
+        </div>
+    </div>
+</body>
+
+</html>
